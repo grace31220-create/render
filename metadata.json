@@ -1,0 +1,6 @@
+{
+  "name": "AI 會議記錄生成與翻譯工具",
+  "description": "這是一個能幫您將會議逐字稿生成重點摘要、決議事項、行動方案，並能快速進行多國語言翻譯的 AI 工具，幫助您大幅提升會議跟進效率。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
